@@ -25,7 +25,7 @@ const SameDayDelivery = () => {
   const [selectedRate, setSelectedRate] = useState(null);
 
   const n8nUrl =
-    "https://whose-paintings-agrees-transaction.trycloudflare.com/webhook/apni-manzil-hyperlocal";
+    "https://the-lease-member-snowboard.trycloudflare.com/webhook/apni-manzil-hyperlocal";
 
   const [formData, setFormData] = useState({
     senderName: '',

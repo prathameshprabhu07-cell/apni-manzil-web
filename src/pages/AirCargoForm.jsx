@@ -11,7 +11,7 @@ import {
 } from "lucide-react";
 
 const WEBHOOK_URL =
-  "https://whose-paintings-agrees-transaction.trycloudflare.com/webhook/Air-Cargo";
+  "https://the-lease-member-snowboard.trycloudflare.com/webhook/Air-Cargo";
 
 const initialForm = {
   originCountry: "India",
