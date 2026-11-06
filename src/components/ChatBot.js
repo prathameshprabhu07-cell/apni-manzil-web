@@ -18,7 +18,7 @@ const ChatBot = () => {
 
   // Apni Manzil AI n8n Webhook
   const AI_WEBHOOK_URL =
-    "https://copper-focus-leading-thereby.trycloudflare.com/webhook/apni-manzil-ai";
+    "https://whose-paintings-agrees-transaction.trycloudflare.com/webhook/apni-manzil-ai";
 
   // Auto scroll
   useEffect(() => {

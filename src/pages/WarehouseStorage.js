@@ -11,7 +11,7 @@ const WarehouseStorage = () => {
   const navigate = useNavigate(); 
   
   // n8n production URL
-  const webhookUrl = "https://copper-focus-leading-thereby.trycloudflare.com/webhook/warehouse";
+  const webhookUrl = "https://whose-paintings-agrees-transaction.trycloudflare.com/webhook/warehouse";
 
   // Warehouse booking / inquiry handler
   const handleWarehouseBooking = async (serviceTitle) => {

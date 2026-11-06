@@ -31,7 +31,7 @@ const TruckOwnerRegister = () => {
   // n8n WEBHOOK
   // =========================================================
   const N8N_WEBHOOK_URL =
-    "https://copper-focus-leading-thereby.trycloudflare.com/webhook/Truck-Owner";
+    "https://whose-paintings-agrees-transaction.trycloudflare.com/webhook/Truck-Owner";
 
   // =========================================================
   // VEHICLES

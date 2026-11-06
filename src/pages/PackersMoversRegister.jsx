@@ -181,7 +181,7 @@ const PackersMoversRegister = () => {
 
     try {
       await fetch(
-        'https://copper-focus-leading-thereby.trycloudflare.com/webhook/Packer_Partner',
+        'https://whose-paintings-agrees-transaction.trycloudflare.com/webhook/Packer_Partner',
         {
           method: 'POST',
           headers: {

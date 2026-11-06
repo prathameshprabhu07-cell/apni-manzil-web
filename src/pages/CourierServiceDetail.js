@@ -22,7 +22,7 @@ import {
 // ============================================================
 
 const BACKEND_BASE_URL =
-  'https://copper-focus-leading-thereby.trycloudflare.com/webhook/apni-manzil-logistics';
+  'https://whose-paintings-agrees-transaction.trycloudflare.com/webhook/apni-manzil-logistics';
 
 const CourierServiceDetail = () => {
   const navigate = useNavigate();
