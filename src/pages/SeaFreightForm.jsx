@@ -19,7 +19,7 @@ import seaFreightShip from "../assets/sea-freight-ship.jpg";
 
 // Apni Manzil Sea Freight Webhook
 const SEA_FREIGHT_WEBHOOK =
-  "https://the-lease-member-snowboard.trycloudflare.com/webhook/Sea-Freight";
+  "https://soap-fitted-ships-tide.trycloudflare.com/webhook/Sea-Freight";
 
 const providers = [
   {

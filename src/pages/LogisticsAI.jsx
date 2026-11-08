@@ -85,7 +85,7 @@ const LogisticsAI = () => {
 
     try {
       const response = await fetch(
-        "https://the-lease-member-snowboard.trycloudflare.com/webhook/Ai-Booking",
+        "https://soap-fitted-ships-tide.trycloudflare.com/webhook/Ai-Booking",
         {
           method: "POST",
           headers: {

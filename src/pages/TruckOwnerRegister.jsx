@@ -31,7 +31,7 @@ const TruckOwnerRegister = () => {
   // n8n WEBHOOK
   // =========================================================
   const N8N_WEBHOOK_URL =
-    "https://the-lease-member-snowboard.trycloudflare.com/webhook/Truck-Owner";
+    "https://soap-fitted-ships-tide.trycloudflare.com/webhook/Truck-Owner";
 
   // =========================================================
   // VEHICLES
