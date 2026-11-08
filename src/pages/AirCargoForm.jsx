@@ -11,7 +11,7 @@ import {
 } from "lucide-react";
 
 const WEBHOOK_URL =
-  "https://soap-fitted-ships-tide.trycloudflare.com/webhook/Air-Cargo";
+  "https://regards-greeting-talent-franklin.trycloudflare.com/webhook/Air-Cargo";
 
 const initialForm = {
   originCountry: "India",

@@ -181,7 +181,7 @@ const PackersMoversRegister = () => {
 
     try {
       await fetch(
-        'https://soap-fitted-ships-tide.trycloudflare.com/webhook/Packer_Partner',
+        'https://regards-greeting-talent-franklin.trycloudflare.com/webhook/Packer_Partner',
         {
           method: 'POST',
           headers: {

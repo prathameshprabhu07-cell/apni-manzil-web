@@ -52,7 +52,7 @@ import {
 ===================================================== */
 
 const CANCEL_WEBHOOK_URL =
-  "https://soap-fitted-ships-tide.trycloudflare.com/webhook/courier-Cancel-Order";
+  "https://regards-greeting-talent-franklin.trycloudflare.com/webhook/courier-Cancel-Order";
 
 
 const CustomerDashboard = () => {

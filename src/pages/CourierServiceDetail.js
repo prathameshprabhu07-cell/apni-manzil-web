@@ -22,7 +22,7 @@ import {
 // ============================================================
 
 const BACKEND_BASE_URL =
-  'https://soap-fitted-ships-tide.trycloudflare.com/webhook/apni-manzil-logistics';
+  'https://regards-greeting-talent-franklin.trycloudflare.com/webhook/apni-manzil-logistics';
 
 const CourierServiceDetail = () => {
   const navigate = useNavigate();
