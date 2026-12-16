@@ -22,7 +22,7 @@ import {
 // ============================================================
 
 const BACKEND_BASE_URL =
-  'https://regards-greeting-talent-franklin.trycloudflare.com/webhook/apni-manzil-logistics';
+  'https://pan-sheet-benefit-acknowledged.trycloudflare.com/webhook/apni-manzil-logistics';
 
 const CourierServiceDetail = () => {
   const navigate = useNavigate();

@@ -27,7 +27,7 @@ import {
 } from "lucide-react";
 
 const WEBHOOK_URL =
-  "https://regards-greeting-talent-franklin.trycloudflare.com/webhook/packer-movers";
+  "https://pan-sheet-benefit-acknowledged.trycloudflare.com/webhook/packer-movers";
 
 const initialForm = {
   contactName: "",

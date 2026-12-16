@@ -18,7 +18,7 @@ const ChatBot = () => {
 
   // Apni Manzil AI n8n Webhook
   const AI_WEBHOOK_URL =
-    "https://regards-greeting-talent-franklin.trycloudflare.com/webhook/apni-manzil-ai";
+    "https://pan-sheet-benefit-acknowledged.trycloudflare.com/webhook/apni-manzil-ai";
 
   // Auto scroll
   useEffect(() => {
