@@ -52,7 +52,7 @@ import {
 ===================================================== */
 
 const CANCEL_WEBHOOK_URL =
-  "https://pan-sheet-benefit-acknowledged.trycloudflare.com/webhook/courier-Cancel-Order";
+  "https://compiled-literary-psychology-contributor.trycloudflare.com/webhook/courier-Cancel-Order";
 
 
 const CustomerDashboard = () => {

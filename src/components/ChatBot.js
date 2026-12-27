@@ -18,7 +18,7 @@ const ChatBot = () => {
 
   // Apni Manzil AI n8n Webhook
   const AI_WEBHOOK_URL =
-    "https://pan-sheet-benefit-acknowledged.trycloudflare.com/webhook/apni-manzil-ai";
+    "https://compiled-literary-psychology-contributor.trycloudflare.com/webhook/apni-manzil-ai";
 
   // Auto scroll
   useEffect(() => {

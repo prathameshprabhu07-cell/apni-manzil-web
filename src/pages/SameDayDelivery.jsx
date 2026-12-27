@@ -25,7 +25,7 @@ const SameDayDelivery = () => {
   const [selectedRate, setSelectedRate] = useState(null);
 
   const n8nUrl =
-    "https://pan-sheet-benefit-acknowledged.trycloudflare.com/webhook/apni-manzil-hyperlocal";
+    "https://compiled-literary-psychology-contributor.trycloudflare.com/webhook/apni-manzil-hyperlocal";
 
   const [formData, setFormData] = useState({
     senderName: '',

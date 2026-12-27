@@ -17,7 +17,7 @@ const Tracking = () => {
     }
 
     try {
-      const response = await fetch("https://pan-sheet-benefit-acknowledged.trycloudflare.com/webhook/Traking", {
+      const response = await fetch("https://compiled-literary-psychology-contributor.trycloudflare.com/webhook/Traking", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",

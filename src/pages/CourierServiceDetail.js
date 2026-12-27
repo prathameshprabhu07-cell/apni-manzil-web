@@ -22,7 +22,7 @@ import {
 // ============================================================
 
 const BACKEND_BASE_URL =
-  'https://pan-sheet-benefit-acknowledged.trycloudflare.com/webhook/apni-manzil-logistics';
+  'https://compiled-literary-psychology-contributor.trycloudflare.com/webhook/apni-manzil-logistics';
 
 const CourierServiceDetail = () => {
   const navigate = useNavigate();

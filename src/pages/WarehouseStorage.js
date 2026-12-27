@@ -11,7 +11,7 @@ const WarehouseStorage = () => {
   const navigate = useNavigate(); 
   
   // n8n production URL
-  const webhookUrl = "https://pan-sheet-benefit-acknowledged.trycloudflare.com/webhook/warehouse";
+  const webhookUrl = "https://compiled-literary-psychology-contributor.trycloudflare.com/webhook/warehouse";
 
   // Warehouse booking / inquiry handler
   const handleWarehouseBooking = async (serviceTitle) => {

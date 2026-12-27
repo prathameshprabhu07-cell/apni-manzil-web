@@ -19,7 +19,7 @@ import seaFreightShip from "../assets/sea-freight-ship.jpg";
 
 // Apni Manzil Sea Freight Webhook
 const SEA_FREIGHT_WEBHOOK =
-  "https://pan-sheet-benefit-acknowledged.trycloudflare.com/webhook/Sea-Freight";
+  "https://compiled-literary-psychology-contributor.trycloudflare.com/webhook/Sea-Freight";
 
 const providers = [
   {

@@ -181,7 +181,7 @@ const PackersMoversRegister = () => {
 
     try {
       await fetch(
-        'https://pan-sheet-benefit-acknowledged.trycloudflare.com/webhook/Packer_Partner',
+        'https://compiled-literary-psychology-contributor.trycloudflare.com/webhook/Packer_Partner',
         {
           method: 'POST',
           headers: {

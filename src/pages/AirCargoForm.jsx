@@ -11,7 +11,7 @@ import {
 } from "lucide-react";
 
 const WEBHOOK_URL =
-  "https://pan-sheet-benefit-acknowledged.trycloudflare.com/webhook/Air-Cargo";
+  "https://compiled-literary-psychology-contributor.trycloudflare.com/webhook/Air-Cargo";
 
 const initialForm = {
   originCountry: "India",

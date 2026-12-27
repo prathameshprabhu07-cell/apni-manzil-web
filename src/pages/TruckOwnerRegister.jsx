@@ -31,7 +31,7 @@ const TruckOwnerRegister = () => {
   // n8n WEBHOOK
   // =========================================================
   const N8N_WEBHOOK_URL =
-    "https://pan-sheet-benefit-acknowledged.trycloudflare.com/webhook/Truck-Owner";
+    "https://compiled-literary-psychology-contributor.trycloudflare.com/webhook/Truck-Owner";
 
   // =========================================================
   // VEHICLES

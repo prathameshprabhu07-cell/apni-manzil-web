@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import "./IndiaPost.css";
 
 const WEBHOOK_URL =
-  "https://pan-sheet-benefit-acknowledged.trycloudflare.com/webhook/india-post-booking-request";
+  "https://compiled-literary-psychology-contributor.trycloudflare.com/webhook/india-post-booking-request";
 
 const initialForm = {
   serviceType: "Domestic Parcel",

@@ -142,7 +142,7 @@ const WarehousePartnerRegister = () => {
 
     try {
       // Sending all form data to your webhook endpoint
-      const response = await fetch('https://pan-sheet-benefit-acknowledged.trycloudflare.com/webhook/Warehouse_Partner', {
+      const response = await fetch('https://compiled-literary-psychology-contributor.trycloudflare.com/webhook/Warehouse_Partner', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
